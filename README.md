@@ -41,13 +41,7 @@ Here’s a preview of the home screen:
 
 ```
 FruitShopApp/
- ├── Views/
- │    ├── HomeView.swift
- │    ├── ProductCard.swift
- │    ├── OfferBanner.swift
- │    └── BottomNav.swift
- ├── Models/
- │    └── Fruit.swift
+ ├── ContentView.swift
  └── Assets/
       └── Images & Colors
 ```
