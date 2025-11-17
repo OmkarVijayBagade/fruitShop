@@ -14,8 +14,7 @@ A clean, modern, and minimal fruit shopping UI built entirely using **SwiftUI**.
 
 Here’s a preview of the home screen:
 
-![Screenshot](Simulator%20Screenshot%20-%20iPhone%2017%20Pro%20-%202025-11-17%20at%2010.50.46.png)
-![Screenshot](<img width="1206" height="2622" alt="fruitShop" src="https://github.com/user-attachments/assets/b66e9161-aa93-4300-9bd5-e60c290a1c01" />
+<img width="206" height="622" alt="fruitShop" src="https://github.com/user-attachments/assets/b66e9161-aa93-4300-9bd5-e60c290a1c01" />
 
 ---
 
